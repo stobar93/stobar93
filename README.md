@@ -28,19 +28,19 @@ I'm a product engineer who likes owning the whole journey: talking to the busine
 
 ### 🧭 Journey
 
-> **🟢 Now · Senior Product Engineer @ Entropia.ai** <sub>Mexico · remote · 2026 –</sub>
+> **🟢 Now · Senior Product Engineer @ Entropia.ai** <sub>Mexico · remote · 2026 –</sub><br/>
 > Leading the design and delivery of complex products for companies across Mexico: an entrepreneurship-ecosystem platform with **2,000+ companies** and an AI agent that drafts each company's growth plan, a nationwide **profitability (P&L) platform** that replaced a manual process, and the MVP of a facial-recognition shift-attendance app.
 
-> **🔷 Tech Lead @ Pari Delivery** <sub>Mexico · remote · 2023 – 2025</sub>
+> **🔷 Tech Lead @ Pari Delivery** <sub>Mexico · remote · 2023 – 2025</sub><br/>
 > Decided to build the company's own e-commerce from scratch on **one codebase for web, iOS and Android**. Hired and led a team of 3. Result: **+25%** direct-channel sales, **+40%** development efficiency and **−90%** manual release time.
 
-> **📱 Senior Frontend Developer @ Orbidi** <sub>Spain · remote · 2023 – 2026</sub>
+> **📱 Senior Frontend Developer @ Orbidi** <sub>Spain · remote · 2023 – 2026</sub><br/>
 > Built the SaaS mobile app end to end, from concept to **500+ monthly active users**, helping Spanish SMBs run their marketing and sales.
 
-> **🛒 Full Stack Developer @ Mayorea** <sub>Mexico · remote · 2022 – 2023</sub>
+> **🛒 Full Stack Developer @ Mayorea** <sub>Mexico · remote · 2022 – 2023</sub><br/>
 > Shipped a B2B e-commerce MVP with early adopters, live in **under four months**.
 
-> **🌱 Before software** <sub>2015 – 2021</sub>
+> **🌱 Before software** <sub>2015 – 2021</sub><br/>
 > Frontend at Muni Tienda, teaching assistant at Henry, and six years in operations, continuous improvement and supply chain (Cargill and others).
 
 <br/>
