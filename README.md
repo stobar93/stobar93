@@ -28,7 +28,7 @@ I'm a product engineer who likes owning the whole journey: talking to the busine
 
 ### 🧭 Journey
 
-> **🟢 Now · Senior Product Engineer @ Entropia.ai** <sub>Mexico · remote · 2026 –</sub><br/>
+> **🟢 Now · Senior Full Stack Engineer @ Entropia.ai** <sub>Mexico · remote · 2026 –</sub><br/>
 > Leading the design and delivery of complex products for companies across Mexico: an entrepreneurship-ecosystem platform with **2,000+ companies** and an AI agent that drafts each company's growth plan, a nationwide **profitability (P&L) platform** that replaced a manual process, and the MVP of a facial-recognition shift-attendance app.
 
 > **🔷 Tech Lead @ Pari Delivery** <sub>Mexico · remote · 2023 – 2025</sub><br/>
