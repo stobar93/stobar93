@@ -1,62 +1,85 @@
-<h1 align="center">Hi, I'm Sebastian Tobar 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Sebastian%20Tobar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Senior%20Product%20Engineer%20%C2%B7%20Tech%20Lead&descSize=20&descAlignY=58&animation=fadeIn" alt="Sebastian Tobar"/>
 
 <p align="center">
-  <b>Senior Product Engineer · Tech Lead</b><br/>
-  Full-stack &amp; mobile with TypeScript, React, Next.js and React Native<br/>
-  📍 Cali, Colombia · Remote (UTC-5) · 🇪🇸 Spanish (native) · 🇬🇧 English (C1)
+  <a href="https://github.com/stobar93"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=I+take+products+from+zero+to+production;Full-stack+%26+mobile+with+TypeScript+%2B+React;Turning+business+problems+into+software;Leading+teams+that+ship" alt="Typing intro"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sebastiantobar-fullstack-dev"><img src="https://img.shields.io/badge/LinkedIn-Sebastian%20Tobar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:contacto@tobar.dev"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/sebastiantobar-fullstack-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:contacto@tobar.dev"><img src="https://img.shields.io/badge/contacto@tobar.dev-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Cali,%20Colombia%20·%20Remote-0f172a?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Spanish%20·%20English%20C1-0f172a?style=flat-square&logo=googletranslate&logoColor=white" alt="Languages"/>
 </p>
 
----
+<br/>
 
-I take products from zero to production and stay close to the business. I'm an industrial engineer by training, so I like turning operations, finance and sales problems into software that people actually use.
+### 👋 About me
 
-- 🚀 Shipped a B2B e-commerce MVP to production in **under four months**
-- 🧭 As Tech Lead, decided to build a company's own web + iOS + Android app from scratch on **one codebase**, and grew direct-channel sales by **25%+**
-- 🏢 Today I lead product builds at Entropia.ai, including an ecosystem platform serving **2,000+ companies**
+I'm a product engineer who likes owning the whole journey: talking to the business, deciding what to build, shipping it and measuring what changed. I started as an industrial engineer in operations and supply chain, and I still bring that lens to software: **fewer manual processes, clearer numbers, happier users.**
 
-## 💼 Career
-
-| Role | Company | When | Highlights |
-|---|---|---|---|
-| **Senior Product Engineer** | Entropia.ai · Mexico, remote | 2026 – now | Lead design and delivery of complex web products for companies across Mexico: an entrepreneurship-ecosystem platform with 2,000+ registered companies and an AI agent that builds each company's growth plan; a nationwide P&L platform that automated a manual profitability process and cut report preparation time; MVP of a facial-recognition shift-attendance app. |
-| **Tech Lead** | Pari Delivery · Mexico, remote | 2023 – 2025 | Built the company's own e-commerce from scratch (web, iOS, Android, one codebase): **+40%** dev efficiency, **+25%** direct-channel sales, **−90%** manual release time. Hired and led a team of 3; dashboards for 10+ business KPIs; AI-assisted practices that raised team output ~30%. |
-| **Senior Frontend Developer** | Orbidi · Spain, remote | 2023 – 2026 | Built the SaaS mobile app end to end, from concept to production: **500+** monthly active users. Designed a modular React Native component system that sped up content review. |
-| **Full Stack Developer** | Mayorea · Mexico, remote | 2022 – 2023 | Designed and launched the B2B e-commerce MVP with early adopters: live in **< 4 months**. Led a tech-debt program that improved stability. |
-| **Frontend Developer** | Muni Tienda · Colombia | 2021 – 2022 | Cart and checkout flows that improved conversion. |
-| **Industrial Engineer** | Cargill and others | 2015 – 2021 | Operations supervision, continuous improvement and supply chain before moving into software. |
-
-## 🛠️ Skills
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,nestjs,django,python,postgres,mongodb,redis,supabase,firebase,docker,aws,vercel,githubactions,jest,kotlin&perline=11" alt="Tech stack"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/2,000%2B-companies%20on%20a%20platform%20I%20lead-2563eb?style=for-the-badge" alt="2,000+ companies"/>
+  <img src="https://img.shields.io/badge/%2B25%25-direct--channel%20sales-16a34a?style=for-the-badge" alt="+25% sales"/>
+  <img src="https://img.shields.io/badge/%E2%88%9290%25-release%20time-9333ea?style=for-the-badge" alt="-90% release time"/>
+  <img src="https://img.shields.io/badge/%3C4%20months-MVP%20to%20production-ea580c?style=for-the-badge" alt="MVP in under 4 months"/>
 </p>
 
-- **Frontend:** React, Next.js (incl. Server Components), Vue.js, TanStack Query, Zustand, Tailwind, Mapbox
-- **Mobile:** React Native, Expo, Capacitor (incl. custom plugins), Ionic, native Android modules, App Store / Google Play releases
-- **Backend & data:** Node.js, NestJS, Django, PostgreSQL, MongoDB, Redis, REST APIs, webhooks
-- **Platform:** Docker, CI/CD, GitHub Actions, AWS, Vercel, Sentry, PostHog, GrowthBook, Grafana
-- **AI:** LLM agents, RAG and embeddings, golden-set evals, MCP, n8n, Claude Code, Cursor, Copilot
-- **Leadership:** team building, mentoring, code review, product discovery, stakeholder management
+<br/>
 
-## 🤝 Where I contribute
+### 🧭 Journey
 
-Most of my work lives in private company repositories, so the contribution graph tells only part of the story:
+> **🟢 Now · Senior Product Engineer @ Entropia.ai** <sub>Mexico · remote · 2026 –</sub>
+> Leading the design and delivery of complex products for companies across Mexico: an entrepreneurship-ecosystem platform with **2,000+ companies** and an AI agent that drafts each company's growth plan, a nationwide **profitability (P&L) platform** that replaced a manual process, and the MVP of a facial-recognition shift-attendance app.
 
-- **Entropia.ai** – profitability (P&L) platform and an AI-driven ecosystem platform for Mexican companies.
-- **Pari Delivery** – the company's own e-commerce and the internal tools behind it.
-- **Orbidi** – the SaaS mobile app that helps Spanish SMBs run their marketing and sales (social media automation, voice agents).
-- **Matt Mobility** *(volunteer)* – mobility app for people with reduced mobility: route tracking, geolocation, user statistics and native crash monitoring.
-- **Side projects** – a personal AI assistant with long-term memory and MCP tools, and a tamper-resistant Android app blocker in React Native + Kotlin.
+> **🔷 Tech Lead @ Pari Delivery** <sub>Mexico · remote · 2023 – 2025</sub>
+> Decided to build the company's own e-commerce from scratch on **one codebase for web, iOS and Android**. Hired and led a team of 3. Result: **+25%** direct-channel sales, **+40%** development efficiency and **−90%** manual release time.
 
-## 🎓 Education
+> **📱 Senior Frontend Developer @ Orbidi** <sub>Spain · remote · 2023 – 2026</sub>
+> Built the SaaS mobile app end to end, from concept to **500+ monthly active users**, helping Spanish SMBs run their marketing and sales.
 
-- **B.Sc. Industrial Engineering** – Universidad del Valle
-- **Full Stack Web Development Bootcamp** – Henry
-- **AI-Assisted Programming Bootcamp** – Dojo Coding
+> **🛒 Full Stack Developer @ Mayorea** <sub>Mexico · remote · 2022 – 2023</sub>
+> Shipped a B2B e-commerce MVP with early adopters, live in **under four months**.
 
-<p align="center"><i>Open to senior product, full-stack and mobile roles. Let's talk!</i></p>
+> **🌱 Before software** <sub>2015 – 2021</sub>
+> Frontend at Muni Tienda, teaching assistant at Henry, and six years in operations, continuous improvement and supply chain (Cargill and others).
+
+<br/>
+
+### 🛠️ Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,nestjs,django,python&theme=dark" alt="Languages and frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,firebase,docker,aws,vercel,githubactions,jest,kotlin&theme=dark" alt="Data and platform"/>
+</p>
+
+<table align="center">
+  <tr>
+    <td valign="top"><b>📱 Mobile</b><br/>React Native · Expo<br/>Capacitor (custom plugins)<br/>Ionic · Android (Kotlin)</td>
+    <td valign="top"><b>🤖 AI</b><br/>LLM agents · RAG<br/>Golden-set evals · MCP<br/>Claude Code · Cursor</td>
+    <td valign="top"><b>🧑‍🤝‍🧑 Leadership</b><br/>Team building · Mentoring<br/>Product discovery<br/>Stakeholder management</td>
+  </tr>
+</table>
+
+<br/>
+
+### 🤝 Where I contribute
+
+Most of my work lives in private company repositories, so the graph below only tells part of the story.
+
+- 🏢 **Entropia.ai** · profitability platform and AI-driven ecosystem platform for Mexican companies
+- 🛵 **Pari Delivery** · the company's own e-commerce and the internal tools behind it
+- 📣 **Orbidi** · the SaaS mobile app for SMB marketing and sales (social media automation, voice agents)
+- ♿ **Matt Mobility** *(volunteer)* · mobility app for people with reduced mobility: route tracking, geolocation and user stats
+- 🧪 **Side projects** · a personal AI assistant with long-term memory and MCP tools, and a tamper-resistant Android app blocker in React Native + Kotlin
+
+<br/>
+
+### 🎓 Education
+
+**B.Sc. Industrial Engineering**, Universidad del Valle · **Full Stack Web Development**, Henry · **AI-Assisted Programming**, Dojo Coding
+
+<br/>
+
+<p align="center"><b>Open to senior product, full-stack and mobile roles.</b> Let's build something people use. ✨</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=120&section=footer" alt=""/>
